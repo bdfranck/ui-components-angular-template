@@ -1,6 +1,6 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-
+import { provideRouter, withViewTransitions } from '@angular/router';
 import { HomeComponent } from './home/home.component';
 import { WorkExperienceComponent } from './work-experience/work-experience.component';
 import { BasicFormComponent } from './basic-form/basic-form.component';
@@ -16,7 +16,8 @@ const routes: Routes = [
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule]
+  exports: [RouterModule],
+  providers: [provideRouter(routes, withViewTransitions())],
 })
 
 export class AppRoutingModule { }

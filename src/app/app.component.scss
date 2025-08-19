@@ -11,6 +11,10 @@
     animation: slide-in 400ms cubic-bezier(0, 0, 0.58, 1) forwards;
 }
 
+@view-transition {
+  navigation: auto;
+}
+
 ::view-transition-old(main-content) {
   animation: slide-out 400ms cubic-bezier(0, 0, 0.58, 1) forwards;
 }
