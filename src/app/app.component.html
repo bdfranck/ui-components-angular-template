@@ -1,5 +1,5 @@
 <goa-one-column-layout>
-  <section slot="header">
+  <section slot="header" class="header">
     <goa-microsite-header
       type="beta"
       version="Angular 1.0"
@@ -9,11 +9,13 @@
     </goa-app-header>
   </section>
 
-  <goa-page-block width="904px">
-    <router-outlet></router-outlet>
-  </goa-page-block>
+  <section class="main-content">
+    <goa-page-block width="904px">
+      <router-outlet></router-outlet>
+    </goa-page-block>
+  </section>
 
-  <section slot="footer">
+  <section slot="footer" class="footer">
     <goa-app-footer maxContentWidth="100%">
       <goa-app-footer-meta-section slot="meta">
         <a href="https://goa-dio.slack.com/archives/C02PLLT9HQ9">
